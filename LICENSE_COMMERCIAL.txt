@@ -1,0 +1,16 @@
+DevSecOps Guard Pro — Commercial Team License (Self-Serve Digital Product)
+Copyright (c) 2026 OnTechnologyCo
+
+Grant of License:
+Upon purchase via Gumroad, you (and your organization/team) are granted a perpetual,
+non-exclusive, worldwide commercial license to install, execute, modify, and integrate
+the included source code and CI/CD templates into unlimited private or commercial
+repositories and CI/CD pipelines.
+
+Restrictions:
+You may not resell, redistribute, or repackage this bundle as a competing standalone
+digital product or commercial template pack.
+
+Warranty & Self-Serve Notice:
+This software is provided "AS IS" without warranty of any kind, express or implied.
+This is a self-serve digital source code download delivered automatically via Gumroad.

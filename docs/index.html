@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevSecOps Guard Pro Suite — Unified Multi-Auditor &amp; SARIF 2.1.0 Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="badge">Zero-Dependency Python 3 CLI · SARIF 2.1.0 GitHub Code Scanning · 32+ Rules</div>
+      <h1>DevSecOps Guard Pro Suite</h1>
+      <p class="subtitle">
+        Unified client-side &amp; CI/CD security gate for AWS IAM JSON Policies, AsyncAPI 3.x specs,
+        Ansible Playbooks, and MongoDB mongod.conf. Auto-detects config types and exports SARIF 2.1.0.
+      </p>
+      <div class="actions">
+        <button id="loadIamBtn" type="button" class="btn btn-secondary">Sample: AWS IAM</button>
+        <button id="loadAnsibleBtn" type="button" class="btn btn-secondary">Sample: Ansible</button>
+        <button id="loadMongodBtn" type="button" class="btn btn-secondary">Sample: MongoDB</button>
+        <button id="loadHardenedBtn" type="button" class="btn btn-primary">Load Hardened IAM</button>
+        <button id="auditBtn" type="button" class="btn btn-accent">Run Unified Audit</button>
+        <button id="downloadSarifBtn" type="button" class="btn btn-outline">Download SARIF 2.1.0</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container grid">
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Config / Policy Input (Auto-Detected)</h2>
+        <span id="detectedMode" class="meta-line">Detecting...</span>
+      </div>
+      <textarea id="suiteInput" spellcheck="false" aria-label="Configuration or Policy Input"></textarea>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Unified Audit &amp; SARIF 2.1.0 Report</h2>
+        <span id="scoreSummary" class="score-pill">0/100 (AT_RISK) · 0 finding(s)</span>
+      </div>
+      <div id="findingsList" class="findings-list"></div>
+    </section>
+  </main>
+
+  <section class="container suite-links">
+    <h2>Included Individual Web Studios (OnTechnologyCo)</h2>
+    <div class="card-row">
+      <a class="tool-link" href="https://ontechnologyco.github.io/iam-policy-guard/" target="_blank" rel="noopener noreferrer">IAM Policy Guard (AWS IAM)</a>
+      <a class="tool-link" href="https://ontechnologyco.github.io/asyncapi3-guard/" target="_blank" rel="noopener noreferrer">AsyncAPI 3.x Guard (EDA)</a>
+      <a class="tool-link" href="https://ontechnologyco.github.io/ansible-playbook-guard/" target="_blank" rel="noopener noreferrer">Ansible Playbook Guard</a>
+      <a class="tool-link" href="https://ontechnologyco.github.io/mongod-cis-guard/" target="_blank" rel="noopener noreferrer">MongoD CIS Guard</a>
+      <a class="tool-link" href="https://github.com/OnTechnologyCo/devsecops-guard-suite/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">Download CLI + SARIF Gate ZIP (v1.0.0)</a>
+    </div>
+  </section>
+
+  <footer class="footer container">
+    <span>100% browser-local execution — zero uploads, zero telemetry, Python 3.9+ stdlib CLI.</span>
+    <a href="https://github.com/OnTechnologyCo/devsecops-guard-suite" target="_blank" rel="noopener noreferrer">GitHub Repository &amp; CI/CD Workflow</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

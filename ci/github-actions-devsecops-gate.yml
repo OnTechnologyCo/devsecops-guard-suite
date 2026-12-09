@@ -1,0 +1,32 @@
+name: DevSecOps Guard Pro Security Gate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  security-events: write
+
+jobs:
+  devsecops-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run DevSecOps Guard Pro Suite (SARIF 2.1.0)
+        run: |
+          python bin/devsecops_suite.py . --sarif devsecops-results.sarif --min-score 85
+
+      - name: Upload SARIF to GitHub Code Scanning
+        if: always()
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: devsecops-results.sarif
